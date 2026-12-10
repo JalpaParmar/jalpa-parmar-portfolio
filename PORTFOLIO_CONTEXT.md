@@ -112,11 +112,12 @@ Do not make the site look like a developer-only portfolio.
 
 Include:
 
+- Project Management Professional (PMP)® — PMI
 - Certified Associate in Project Management (CAPM)® — PMI
 - Intelligent Automation for Project Managers — PMI
 - Microservices Architecture — The Complete Guide
 - Software Architecture & Design of Modern Large Scale Systems
-- PMP preparation in progress
+- PMP certified
 - Bachelor of Engineering — Information Technology, The Maharaja Sayajirao University of Baroda
 
 Languages:
